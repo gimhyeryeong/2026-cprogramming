@@ -1,3 +1,4 @@
+<img width="761" height="534" alt="정상 구매" src="https://github.com/user-attachments/assets/2f16ad78-6082-4392-8d2c-e91d21974091" />
 # 자판기 프로그램
 **이름**: 김혜령
 **소속**: 대구가톨릭대학교 컴퓨터소프트웨어학부
@@ -46,4 +47,5 @@ if문을 활용하여 상품 번호, 재고, 잔액을 순서대로 확인하도
 ## 5. 프로그램의 동작과 결과
 
 
+<img width="761" height="534" alt="정상 구매" src="https://github.com/user-attachments/assets/494b57d3-fe4d-49ca-8515-23d4e777c5c6" />
 
