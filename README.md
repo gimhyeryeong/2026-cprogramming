@@ -45,6 +45,15 @@ if문을 활용하여 상품 번호, 재고, 잔액을 순서대로 확인하도
 
 ## 5. 프로그램의 동작과 결과
 
-
+1. 정상 구매
 <img width="761" height="534" alt="정상 구매" src="https://github.com/user-attachments/assets/494b57d3-fe4d-49ca-8515-23d4e777c5c6" />
+
+2. 잔액 부족
+<img width="614" height="475" alt="잔액부족" src="https://github.com/user-attachments/assets/f7e9db96-aa2f-4ac1-85a8-617904d5af4a" />
+
+3. 잘못된 상품 번호
+<img width="603" height="476" alt="잘못된 상품 번호" src="https://github.com/user-attachments/assets/c4c8c306-0e85-4484-ac15-6e6af06d85ea" />
+
+
+
 
